@@ -1,0 +1,12 @@
+{
+  "name": "veevotech-sms",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "description": "Streamlined SMS and Voice OTP client wrapper for Veevo Tech CPaaS v3.0 using native fetch",
+  "author": "Nouman Qamar",
+  "keywords": ["veevotech", "sms", "voice-otp", "cpaas"],
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
